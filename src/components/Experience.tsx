@@ -1,9 +1,9 @@
 const experience = [
   {
     period: "Jun 2025 – Now",
-    role: "Backend Developer",
+    role: "Middle Backend Developer",
     company: "ADS Digital Partner",
-    type: "Contract",
+    type: "Fulltime",
     location: "Surabaya",
     bullets: [
       "Social media management system — Express + TypeScript.",

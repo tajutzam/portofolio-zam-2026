@@ -61,6 +61,18 @@ const projects = [
   },
   {
     index: "06",
+    name: "Inovanet",
+    client: "PT. Inova Net Perkasa",
+    description:
+      "Company profile website for an Internet Service Provider (ISP), featuring service packages, network coverage information, and client onboarding inquiry.",
+    role: "Fullstack",
+    stack: ["Laravel", "PHP", "Tailwind CSS"],
+    link: "https://inovanet.id",
+    linkLabel: "inovanet.id",
+    featured: false,
+  },
+  {
+    index: "07",
     name: "Career Counseling API",
     client: "JTI Innovation Center",
     description:
